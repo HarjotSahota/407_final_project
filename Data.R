@@ -1,6 +1,7 @@
 library(dplyr)
 library(readr)
 library(ggplot2)
+set.seed(123)
 
 nba <- read_csv("/Users/harjotsahota/Desktop/NBA_players_data.csv")
 
@@ -103,7 +104,28 @@ ggplot(final_results, aes(x = factor(Sample_Size), y = MSE, fill = Method)) +
     y = "MSE"
   )
 
-set.seed(123)
+# Count of players by position
+ggplot(position_summary, aes(x = position_group, y = count, fill = position_group)) +
+  geom_col() +
+  labs(
+    title = "Number of Players by Position",
+    x = "Position",
+    y = "Count"
+  ) +
+  scale_fill_manual(values = c(
+    "Guard" = "blue",
+    "Forward" = "orange",
+    "Center" = "green"
+  ))
+
+# Histogram of assists per game
+ggplot(nba_clean, aes(x = ApG)) +
+  geom_histogram(bins = 15, fill = "skyblue", color = "black") +
+  labs(
+    title = "Distribution of Assists per Game",
+    x = "Assists per Game",
+    y = "Count"
+  )
 
 final_results <- bind_rows(
   run_simulation(nba_clean, 30),
