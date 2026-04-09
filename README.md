@@ -28,6 +28,36 @@ Guards have higher assists per game than forwards and centers, which supports th
 
 ---
 
+### Number of Players by Position
+
+<img width="1492" height="972" alt="image" src="https://github.com/user-attachments/assets/f9fce9e6-94ff-448b-b19b-6f7d4198a10d" />
+
+
+This shows how players are distributed across positions.
+
+- Guards make up the largest portion of players  
+- Forwards are the second largest group  
+- Centers are the smallest group  
+
+This uneven distribution supports the use of stratified sampling.
+
+---
+
+### Distribution of Assists per Game
+
+<img width="1492" height="972" alt="image" src="https://github.com/user-attachments/assets/37ade59c-c6ea-43ce-81d2-4c34758c1016" />
+
+
+This histogram shows how assists per game are distributed across all players.
+
+- Most players have low assists per game (around 0–3)  
+- The distribution is right-skewed  
+- A few players have very high assist values (outliers)  
+
+This variability helps explain why sampling methods can perform differently.
+
+---
+
 ### Sample of Cleaned Data
 
 <img width="610" height="319" alt="Screenshot 2026-04-01 at 11 46 07 AM" src="https://github.com/user-attachments/assets/c3453288-e3a6-4def-8bd2-9c9dab91eda5" />
